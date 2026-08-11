@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery | EliteSports Pro</title>
+    <link rel="stylesheet" href="css/gallery.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="overlay"></div>
+
+    <!-- زر الرجوع -->
+    <a href="index.html" class="back-btn">
+      <i class="fa-solid fa-arrow-left"></i> Back Home
+    </a>
+
+    <section class="gallery-section">
+      <!-- العنوان -->
+      <div class="section-intro">
+        <p class="intro-text">My EliteSports Pro Is The Best Center</p>
+        <p class="intro-name">My Name Is <em>Muhammad</em></p>
+      </div>
+
+      <hr />
+
+      <h2 class="gallery-title">🏆 Our Facilities Gallery</h2>
+      <p class="gallery-subtitle">Explore 35+ Sports Facilities</p>
+
+      <!-- فلاتر البحث -->
+      <div class="gallery-controls">
+        <div class="search-box">
+          <i class="fa-solid fa-search"></i>
+          <input type="text" id="gallerySearch" placeholder="Search sport..." />
+        </div>
+
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="team">Team Sports</button>
+          <button class="filter-btn" data-filter="individual">
+            Individual
+          </button>
+          <button class="filter-btn" data-filter="combat">Combat</button>
+          <button class="filter-btn" data-filter="other">Other</button>
+        </div>
+
+        <div class="counter"><span id="visibleCount">35</span> / 35 Photos</div>
+      </div>
+
+      <!-- معرض الصور -->
+      <div class="facilities-gallery" id="gallery">
+        <!-- 1. الجيم -->
+        <figure
+          class="facility-card reveal"
+          data-category="other"
+          data-name="Modern Gym Training"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80"
+            alt="Modern gym"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🏋️</span>
+            <h3>Modern Gym Training</h3>
+            <p>أحدث معدات رفع الأثقال</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 2. كرة القدم -->
+        <figure
+          class="facility-card reveal"
+          data-category="team"
+          data-name="Football Field"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1553778263-73a83bab9b0c?w=800&q=80"
+            alt="Football"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">⚽</span>
+            <h3>Football Field</h3>
+            <p>ملعب كرة قدم احترافي</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 3. كرة السلة -->
+        <figure
+          class="facility-card reveal"
+          data-category="team"
+          data-name="Basketball Court"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800&q=80"
+            alt="Basketball"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🏀</span>
+            <h3>Basketball Court</h3>
+            <p>ملعب كرة سلة حديث</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 4. الكرة الطائرة -->
+        <figure
+          class="facility-card reveal"
+          data-category="team"
+          data-name="Volleyball Court"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=800&q=80"
+            alt="Volleyball"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🏐</span>
+            <h3>Volleyball Court</h3>
+            <p>ملعب كرة طائرة احترافي</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 5. كرة اليد -->
+        <figure
+          class="facility-card reveal"
+          data-category="team"
+          data-name="Handball Training"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&q=80"
+            alt="Handball"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🤾</span>
+            <h3>Handball Training</h3>
+            <p>ملعب كرة يد احترافي</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 6. كرة الماء -->
+        <figure
+          class="facility-card reveal"
+          data-category="team"
+          data-name="Water Polo"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1530549387789-4c1017266635?w=800&q=80"
+            alt="Water Polo"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🤽</span>
+            <h3>Water Polo</h3>
+            <p>رياضة كرة الماء</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 7. السباحة -->
+        <figure
+          class="facility-card reveal"
+          data-category="individual"
+          data-name="Swimming Pool"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=800&q=80"
+            alt="Swimming"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🏊</span>
+            <h3>Swimming Pool</h3>
+            <p>حمام سباحة أولمبي</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 8. التنس -->
+        <figure
+          class="facility-card reveal"
+          data-category="individual"
+          data-name="Tennis Court"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=800&q=80"
+            alt="Tennis"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🎾</span>
+            <h3>Tennis Court</h3>
+            <p>ملعب تنس احترافي</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 9. الإسكواش -->
+        <figure
+          class="facility-card reveal"
+          data-category="individual"
+          data-name="Squash Court"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=800&q=80"
+            alt="Squash"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🎾</span>
+            <h3>Squash Court</h3>
+            <p>ملعب إسكواش حديث</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 10. تنس الطاولة -->
+        <figure
+          class="facility-card reveal"
+          data-category="individual"
+          data-name="Table Tennis"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1534158914592-062992fbe900?w=800&q=80"
+            alt="Table Tennis"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🏓</span>
+            <h3>Table Tennis</h3>
+            <p>طاولات تنس احترافية</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 11. الريشة الطائرة -->
+        <figure
+          class="facility-card reveal"
+          data-category="individual"
+          data-name="Badminton"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=800&q=80"
+            alt="Badminton"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🏸</span>
+            <h3>Badminton</h3>
+            <p>ملعب ريشة طائرة</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 12. ألعاب القوى -->
+        <figure
+          class="facility-card reveal"
+          data-category="individual"
+          data-name="Athletics"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1532444458054-01a7dd3e9fca?w=800&q=80"
+            alt="Athletics"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🏃</span>
+            <h3>Athletics</h3>
+            <p>مضمار ألعاب القوى</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 13. الجري -->
+        <figure
+          class="facility-card reveal"
+          data-category="individual"
+          data-name="Running"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1461896836934-bd45ba8fcf9b?w=800&q=80"
+            alt="Running"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🏃</span>
+            <h3>Running</h3>
+            <p>مسار جري احترافي</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 14. ركوب الدراجات -->
+        <figure
+          class="facility-card reveal"
+          data-category="individual"
+          data-name="Cycling"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1541625602330-2277a4c46182?w=800&q=80"
+            alt="Cycling"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🚴</span>
+            <h3>Cycling</h3>
+            <p>مسار دراجات هوائية</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 15. الملاكمة -->
+        <figure
+          class="facility-card reveal"
+          data-category="combat"
+          data-name="Boxing Gym"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?w=800&q=80"
+            alt="Boxing"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🥊</span>
+            <h3>Boxing Gym</h3>
+            <p>صالة ملاكمة متكاملة</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 16. المصارعة -->
+        <figure
+          class="facility-card reveal"
+          data-category="combat"
+          data-name="Wrestling"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1552072092-7f9c9157f651?w=800&q=80"
+            alt="Wrestling"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🤼</span>
+            <h3>Wrestling</h3>
+            <p>صالة مصارعة احترافية</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 17. الجودو -->
+        <figure
+          class="facility-card reveal"
+          data-category="combat"
+          data-name="Judo"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=800&q=80"
+            alt="Judo"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🥋</span>
+            <h3>Judo</h3>
+            <p>تدريب الجودو</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 18. الكاراتيه -->
+        <figure
+          class="facility-card reveal"
+          data-category="combat"
+          data-name="Karate"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1555597673-b21d5c934865?w=800&q=80"
+            alt="Karate"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🥋</span>
+            <h3>Karate</h3>
+            <p>صالة كاراتيه</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 19. التايكوندو -->
+        <figure
+          class="facility-card reveal"
+          data-category="combat"
+          data-name="Taekwondo"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1591849005891-6cd329379e7e?w=800&q=80"
+            alt="Taekwondo"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🥋</span>
+            <h3>Taekwondo</h3>
+            <p>تدريب التايكوندو</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 20. الكيك بوكسينج -->
+        <figure
+          class="facility-card reveal"
+          data-category="combat"
+          data-name="Kickboxing"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1517438322307-e67111335449?w=800&q=80"
+            alt="Kickboxing"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🥊</span>
+            <h3>Kickboxing</h3>
+            <p>صالة كيك بوكسينج</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 21. المبارزة -->
+        <figure
+          class="facility-card reveal"
+          data-category="combat"
+          data-name="Fencing"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1591117274411-0c7492fbe900?w=800&q=80"
+            alt="Fencing"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🤺</span>
+            <h3>Fencing</h3>
+            <p>صالة مبارزة</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 22. اليوجا -->
+        <figure
+          class="facility-card reveal"
+          data-category="other"
+          data-name="Yoga Studio"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&q=80"
+            alt="Yoga"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🧘</span>
+            <h3>Yoga Studio</h3>
+            <p>استوديو يوجا هادي</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 23. اللياقة البدنية -->
+        <figure
+          class="facility-card reveal"
+          data-category="other"
+          data-name="Fitness Training"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&q=80"
+            alt="Fitness"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">💪</span>
+            <h3>Fitness Training</h3>
+            <p>تمارين لياقة جماعية</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 24. كروس فت -->
+        <figure
+          class="facility-card reveal"
+          data-category="other"
+          data-name="CrossFit"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=800&q=80"
+            alt="CrossFit"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🏋️</span>
+            <h3>CrossFit</h3>
+            <p>تمارين كروس فت مكثفة</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 25. الجمباز -->
+        <figure
+          class="facility-card reveal"
+          data-category="other"
+          data-name="Gymnastics"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1547153774-4b3544a6a6c1?w=800&q=80"
+            alt="Gymnastics"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🤸</span>
+            <h3>Gymnastics</h3>
+            <p>صالة جمباز احترافية</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 26. الرماية -->
+        <figure
+          class="facility-card reveal"
+          data-category="other"
+          data-name="Shooting"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1595535873420-a599195b3f4a?w=800&q=80"
+            alt="Shooting"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🎯</span>
+            <h3>Shooting</h3>
+            <p>ميدان رماية آمن</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 27. الرماية بالقوس -->
+        <figure
+          class="facility-card reveal"
+          data-category="other"
+          data-name="Archery"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1510925758641-869d353cecc7?w=800&q=80"
+            alt="Archery"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🏹</span>
+            <h3>Archery</h3>
+            <p>ميدان رماية بالقوس</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 28. الفروسية -->
+        <figure
+          class="facility-card reveal"
+          data-category="other"
+          data-name="Equestrian"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=800&q=80"
+            alt="Equestrian"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🐎</span>
+            <h3>Equestrian</h3>
+            <p>اسطبلات فروسية</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 29. التجديف -->
+        <figure
+          class="facility-card reveal"
+          data-category="other"
+          data-name="Rowing"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1545230404-2bbe130300ee?w=800&q=80"
+            alt="Rowing"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🚣</span>
+            <h3>Rowing</h3>
+            <p>قوارب تجديف</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 30. الشراع -->
+        <figure
+          class="facility-card reveal"
+          data-category="other"
+          data-name="Sailing"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1540946485063-a40da27545f8?w=800&q=80"
+            alt="Sailing"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">⛵</span>
+            <h3>Sailing</h3>
+            <p>رياضة الشراع</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 31. الغطس -->
+        <figure
+          class="facility-card reveal"
+          data-category="other"
+          data-name="Diving"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1544551763-77ef2d0cfc6c?w=800&q=80"
+            alt="Diving"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🤿</span>
+            <h3>Diving</h3>
+            <p>منصة غطس احترافية</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 32. الشطرنج -->
+        <figure
+          class="facility-card reveal"
+          data-category="other"
+          data-name="Chess"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1586165368502-1bad197a6461?w=800&q=80"
+            alt="Chess"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">♟️</span>
+            <h3>Chess</h3>
+            <p>غرفة شطرنج هادئة</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 33. تسلق الصخور -->
+        <figure
+          class="facility-card reveal"
+          data-category="other"
+          data-name="Rock Climbing"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1522163182402-834f871fd851?w=800&q=80"
+            alt="Rock Climbing"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🧗</span>
+            <h3>Rock Climbing</h3>
+            <p>جدار تسلق صخور</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 34. التزلج -->
+        <figure
+          class="facility-card reveal"
+          data-category="other"
+          data-name="Skateboarding"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1504150558240-0b4fd8946624?w=800&q=80"
+            alt="Skateboarding"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🛹</span>
+            <h3>Skateboarding</h3>
+            <p>حلبة تزلج</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+
+        <!-- 35. فنون القتال -->
+        <figure
+          class="facility-card reveal"
+          data-category="combat"
+          data-name="Martial Arts"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1555597673-b21d5c934865?w=800&q=80"
+            alt="Martial Arts"
+            loading="lazy"
+          />
+          <div class="card-overlay">
+            <span class="facility-icon">🥋</span>
+            <h3>Martial Arts</h3>
+            <p>صالة فنون قتال متنوعة</p>
+            <button class="view-btn">
+              <i class="fa-solid fa-expand"></i> View
+            </button>
+          </div>
+        </figure>
+      </div>
+
+      <!-- رسالة "لا توجد نتائج" -->
+      <div class="no-results" id="noResults">
+        <i class="fa-solid fa-search"></i>
+        <h3>No results found</h3>
+        <p>Try a different search term</p>
+      </div>
+
+      <!-- روابط التواصل -->
+      <div class="social-links">
+        <a class="contact-btn" href="https://www.google.com" target="_blank"
+          >Google</a
+        >
+        <a class="contact-btn" href="https://www.facebook.com" target="_blank"
+          >Facebook</a
+        >
+        <a class="contact-btn" href="https://www.tiktok.com" target="_blank"
+          >TikTok</a
+        >
+        <a class="contact-btn" href="https://web.whatsapp.com" target="_blank"
+          >WhatsApp</a
+        >
+      </div>
+    </section>
+
+    <!-- Lightbox لعرض الصور بالحجم الكامل -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose">✖</button>
+      <button class="lightbox-prev" id="lightboxPrev">❮</button>
+      <button class="lightbox-next" id="lightboxNext">❯</button>
+      <div class="lightbox-content">
+        <img id="lightboxImg" src="" alt="" />
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+      </div>
+    </div>
+    <script src="javascript/gallery.js"></script>
+  </body>
+</html>
